@@ -1,0 +1,25 @@
+{
+  "palettes": [
+    "white-link-blue"
+  ],
+  "types": [
+    "funnel"
+  ],
+  "dealt": [
+    "funnel",
+    "gabarito",
+    "epilogue"
+  ],
+  "moments": [
+    {
+      "id": "word-highlight",
+      "at": "2026-12-21T10:53:55.427Z",
+      "seed": "7d505e09"
+    },
+    {
+      "id": "line-carries-colour",
+      "at": "2026-12-21T10:53:55.427Z",
+      "seed": "7d505e09"
+    }
+  ]
+}
