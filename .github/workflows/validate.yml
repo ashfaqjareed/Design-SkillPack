@@ -1,0 +1,17 @@
+name: validate
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Scan skill pack
+        run: python3 tests/validate_skill.py .
+      - name: Attack tests for the scanner
+        run: python3 tests/test_validator.py
