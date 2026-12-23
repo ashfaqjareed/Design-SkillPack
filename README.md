@@ -9,7 +9,7 @@
 [![Checks](https://img.shields.io/github/actions/workflow/status/ashfaqjareed/Design-SkillPack/validate.yml?style=for-the-badge&label=security%20scan)](https://github.com/ashfaqjareed/Design-SkillPack/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Install](#install) &nbsp;|&nbsp; [Try it](#try-it) &nbsp;|&nbsp; [How it works](#how-it-works) &nbsp;|&nbsp; [Security](#security-by-design) &nbsp;|&nbsp; [Contribute](#contribute)
+[Start here](GETTING_STARTED.md) &nbsp;|&nbsp; [Install](#install) &nbsp;|&nbsp; [Try it](#try-it) &nbsp;|&nbsp; [How it works](#how-it-works) &nbsp;|&nbsp; [Security](#security-by-design) &nbsp;|&nbsp; [Contribute](#contribute)
 
 **If this saves you time, [star the repo](https://github.com/ashfaqjareed/Design-SkillPack). It is the best way to help others find it.**
 
