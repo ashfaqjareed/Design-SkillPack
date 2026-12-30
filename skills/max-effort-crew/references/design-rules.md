@@ -1,6 +1,7 @@
 # Design rules
 
 Use for websites, apps, UI, posters, motion, and video.
+Building a website or app screen? If the art-direction skill is installed, let it lead the look and use this file as a checklist.
 
 ## Start
 1. One clear concept. One palette. Say both in one line each before building.
@@ -42,8 +43,8 @@ Use for websites, apps, UI, posters, motion, and video.
 ## Motion
 - Every interactive element: hover, press, focus, and a real transition.
 - Animate transform and opacity only. Target 60 frames per second.
-- Durations: short for feedback, longer for page changes. Use ease-out for entering, ease-in for leaving.
-- Respect the reduced-motion setting: swap movement for a fade or no animation.
+- Durations: short for feedback, longer for page changes. Use ease-out for entering and leaving, and make leaving faster. Ease-in feels slow because it starts late.
+- Respect the reduced-motion setting: swap movement for a fade or no animation. Then look at the page in that mode, because overlapping text often hides there.
 - Scroll effects must not hijack scrolling or hurt reading.
 
 ## Poster and print
