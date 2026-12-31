@@ -143,8 +143,8 @@ Honest limits: a skill cannot force a model to obey, and a static scan cannot ca
 
 | Where | How | Status |
 |---|---|---|
-| Claude Code | Native skill folder | Works as designed |
-| Claude app | Zip upload | Works as designed |
+| Claude Code | Native skill folder | Expected to work, not fully tested |
+| Claude app | Zip upload | Expected to work, not fully tested |
 | Tools that read AGENTS.md | Project root file | Results vary by tool |
 | Any chat or local model | Paste AGENTS.md | Results vary, small models need testing |
 
