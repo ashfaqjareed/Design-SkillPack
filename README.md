@@ -31,15 +31,6 @@ Max Effort Crew fixes the order of work:
 
 It is plain Markdown. No scripts, no network calls, nothing to install inside the skill.
 
-## Two skills
-
-| Skill | Use it for |
-|---|---|
-| `max-effort-crew` | Any task: asks first, works in expert roles, attacks its own result |
-| `art-direction` | Websites and app screens that must not look AI-generated: one idea from the client's own subject, tested buttons, scroll and menu recipes, front-end security checks |
-
-They work alone or together.
-
 ## What you get
 
 | Role | What it does |
@@ -64,26 +55,26 @@ git clone https://github.com/ashfaqjareed/Design-SkillPack.git
 cd Design-SkillPack
 ```
 
-Then copy both skill folders into your skills folder.
+Then copy the skill folder into your skills folder.
 
 Windows PowerShell:
 
 ```
-Copy-Item -Recurse skills\* $HOME\.claude\skills\
+Copy-Item -Recurse skills\max-effort-crew $HOME\.claude\skills\
 ```
 
 Linux or Mac:
 
 ```
-cp -r skills/* ~/.claude/skills/
+cp -r skills/max-effort-crew ~/.claude/skills/
 ```
 
 Start a new session and give it a real task.
 
 ### Claude app
 
-1. Zip one skill folder so the folder sits inside the zip. Repeat for the second skill.
-2. Open Plugins, choose Add, then Upload plugin. Menu names can change.
+1. Zip the `max-effort-crew` folder so the folder sits inside the zip.
+2. Open Settings, find the Skills section, and upload the zip. Menu names can change.
 
 ### Other tools and models
 
@@ -165,9 +156,6 @@ Tested model results will be published in `tests/results.md`. Run the injection 
 skills/max-effort-crew/
   SKILL.md                  the skill itself
   references/               roles, questions, design rules, pre-ship checklist, injection defense
-skills/art-direction/
-  SKILL.md                  finding the idea, build rules, proof steps
-  references/               buttons, hero and scroll, menu and forms, front-end security, free companion skills
 AGENTS.md                   short universal version for any tool
 tests/
   validate_skill.py         security and structure scanner

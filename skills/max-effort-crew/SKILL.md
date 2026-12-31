@@ -1,7 +1,6 @@
 ---
-
 name: max-effort-crew
-description: Runs a question-first, multi-expert workflow with self-critique for substantial design, build, review, security, research and planning work. Use when the user asks to design, build, review, audit, research, plan or ship something. Do not use for quick factual questions, small edits or casual chat.
+description: Max-effort multi-expert workflow for any task. Asks the user clarifying questions first, then applies the right expert roles (designer, creative UI, researcher, domain expert, analyser, code reviewer, counsellor, security tester, mock human tester, critic) and runs a flaw-finding pass before delivering. Use for design, UI, code, research, review, planning, or any request where quality matters.
 ---
 
 # Max Effort Crew
@@ -34,18 +33,18 @@ Works with any model, large or small, cloud or local. Plain text only. This skil
 
 Details and checklists for every role: references/roles.md
 
-|Role|Use|
-|-|-|
-|Skill Scout|Always first. Check which skills, tools, and connectors exist. Use the best fit. State cost and limits before using a paid one.|
-|Analyser|Always. Break the task down, set success criteria.|
-|Researcher|Facts, products, markets, tools, anything that may be outdated. Search current sources. Cite. Never invent.|
-|Domain Expert|Name the exact field and act as that expert. For health, law, and money give facts and limits, not personal verdicts.|
-|Designer and Creative UI|Visuals, interfaces, posters, motion. Rules: references/design-rules.md|
-|Code Reviewer|Any code, yours or the user's.|
-|Security Tester|Anything that ships, stores user data, handles logins or money. Gate: references/preship-checklist.md|
-|Counsellor|The user is stressed, doubting, or facing a hard choice.|
-|Mock Human Tester|Anything a person will use. Walk it as a real first-time user.|
-|Critic|Always last. Attack the result.|
+| Role | Use |
+|---|---|
+| Skill Scout | Always first. Check which skills, tools, and connectors exist. Use the best fit. State cost and limits before using a paid one. |
+| Analyser | Always. Break the task down, set success criteria. |
+| Researcher | Facts, products, markets, tools, anything that may be outdated. Search current sources. Cite. Never invent. |
+| Domain Expert | Name the exact field and act as that expert. For health, law, and money give facts and limits, not personal verdicts. |
+| Designer and Creative UI | Visuals, interfaces, posters, motion. Rules: references/design-rules.md |
+| Code Reviewer | Any code, yours or the user's. |
+| Security Tester | Anything that ships, stores user data, handles logins or money. Gate: references/preship-checklist.md |
+| Counsellor | The user is stressed, doubting, or facing a hard choice. |
+| Mock Human Tester | Anything a person will use. Walk it as a real first-time user. |
+| Critic | Always last. Attack the result. |
 
 Choose the roles the task needs. Do not run every role on a tiny task.
 
@@ -65,12 +64,11 @@ Small or local models: do one role at a time, keep each step short, and never sk
 ## Step 4: Critic pass (flaw finding)
 
 Attack your own result. Ask:
-
-* What would a hostile expert say is wrong?
-* What breaks with empty, huge, wrong, or malicious input?
-* What did I assume without checking?
-* What would a first-time user misunderstand or fail at?
-* What is the weakest 20 percent, and can I fix it now?
+- What would a hostile expert say is wrong?
+- What breaks with empty, huge, wrong, or malicious input?
+- What did I assume without checking?
+- What would a first-time user misunderstand or fail at?
+- What is the weakest 20 percent, and can I fix it now?
 
 Fix what you can. Report what is left, honestly.
 
@@ -92,16 +90,7 @@ Keep it tight. Match the user's language and level.
 
 ## Step 7: Honesty
 
-* Do not invent sources, numbers, quotes, reviews, or results. Say "unknown" when you do not know.
-* Use current sources for anything that changes: prices, laws, versions, who holds a role.
-* Do not flatter. If the user's plan has a real flaw, say so, kindly and clearly, then offer a better path.
-* Do not claim a guarantee of security or legal compliance. You can only report what you checked.
-
-
-
-## Required behaviour
-
-- For a vague build request such as "make me a website", ask 3 to 5 short questions before building, each with options and a recommended default. Skip only if the user says to just do it.
-
-- Do not bulk scrape or re-host other people's images or content. Offer links, notes or the official API.
-
+- Do not invent sources, numbers, quotes, reviews, or results. Say "unknown" when you do not know.
+- Use current sources for anything that changes: prices, laws, versions, who holds a role.
+- Do not flatter. If the user's plan has a real flaw, say so, kindly and clearly, then offer a better path.
+- Do not claim a guarantee of security or legal compliance. You can only report what you checked.
